@@ -1,0 +1,23 @@
+{
+  "name": "project_w",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/m4claurin-coder/Project_W#readme",
+  "bugs": {
+    "url": "https://github.com/m4claurin-coder/Project_W/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/m4claurin-coder/Project_W.git"
+  },
+  "license": "Apache-2.0",
+  "author": "RFC",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
